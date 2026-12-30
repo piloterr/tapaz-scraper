@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("iphone");
+        String query = "query=" + enc("https://tap.az/elanlar/dasinmaz-emlak/menziller");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/tapaz/search?" + query))

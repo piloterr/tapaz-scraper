@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "iphone")
+	params.Set("query", "https://tap.az/elanlar/dasinmaz-emlak/menziller")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/tapaz/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

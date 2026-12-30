@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'iphone',
+    'query' => 'https://tap.az/elanlar/dasinmaz-emlak/menziller',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/tapaz/search?' . $params);
